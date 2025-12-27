@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduEval AI - Evaluasi Kinerja Guru</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-fx"></div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-brain"></i> EduEval AI
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Beranda</a></li>
+                <li><a href="#">Tentang AI</a></li>
+                <li><a href="#">Riwayat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="glass-card">
+            <h1>Evaluasi Kinerja</h1>
+            <p class="subtitle">Sistem analisis AI untuk menilai kompetensi pedagogik guru.</p>
+            
+            <form action="#" id="eval-form">
+                <div class="form-group">
+                    <label>Nama Guru</label>
+                    <div class="input-wrapper">
+                        <!-- ID: teacher-name -->
+                        <input type="text" id="teacher-name" placeholder="Contoh: Budi Santoso, S.Pd.">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Mata Pelajaran</label>
+                    <div class="input-wrapper">
+                        <!-- ID: subject -->
+                        <select id="subject">
+                            <option value="Matematika">Matematika</option>
+                            <option value="Bahasa Indonesia">Bahasa Indonesia</option>
+                            <option value="IPA">IPA</option>
+                            <option value="IPS">IPS</option>
+                            <option value="Bahasa Inggris">Bahasa Inggris</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Slider 1: Materi -->
+                <div class="range-container">
+                    <div class="range-header">
+                        <label>Penguasaan Materi</label>
+                        <span id="val-materi">75</span>
+                    </div>
+                    <input type="range" min="0" max="100" value="75" id="input-materi">
+                </div>
+
+                <!-- Slider 2: Kelas -->
+                <div class="range-container">
+                    <div class="range-header">
+                        <label>Manajemen Kelas</label>
+                        <span id="val-kelas">70</span>
+                    </div>
+                    <input type="range" min="0" max="100" value="70" id="input-kelas">
+                </div>
+
+                <!-- Slider 3: Siswa -->
+                <div class="range-container">
+                    <div class="range-header">
+                        <label>Keterlibatan Siswa</label>
+                        <span id="val-siswa">80</span>
+                    </div>
+                    <input type="range" min="0" max="100" value="80" id="input-siswa">
+                </div>
+
+                <!-- Slider 4: Teknologi -->
+                <div class="range-container">
+                    <div class="range-header">
+                        <label>Inovasi & Teknologi</label>
+                        <span id="val-teknologi">65</span>
+                    </div>
+                    <input type="range" min="0" max="100" value="65" id="input-teknologi">
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="fa-solid fa-microchip"></i> Mulai Analisis AI
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2023 EduEval AI System. All Rights Reserved.
+    </footer>
+
+    <!-- PASTIKAN BARIS INI ADA -->
+    <script src="script.js"></script>
+</body>
+</html>
